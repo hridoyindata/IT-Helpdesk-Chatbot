@@ -1,0 +1,300 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "hi there",
+        "hey there"
+      ],
+      "responses": [
+        "Hi, what IT problem can I help you with today?",
+        "Hello, describe the issue and I will point you in the right direction."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "that is all",
+        "im done",
+        "exit"
+      ],
+      "responses": [
+        "No worries, come back any time your tech acts up."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "cheers",
+        "that worked",
+        "much appreciated"
+      ],
+      "responses": [
+        "You are welcome. Anything else giving you trouble?"
+      ]
+    },
+    {
+      "tag": "identity",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "what can you do",
+        "help",
+        "what do you know"
+      ],
+      "responses": [
+        "I am an IT helpdesk chatbot. I can help with passwords, wifi, printers, email, VPN, slow computers, crashes, storage, meetings and more. Just describe the problem in your own words."
+      ]
+    },
+    {
+      "tag": "password_reset",
+      "patterns": [
+        "i forgot my password",
+        "reset my password",
+        "cannot log in",
+        "locked out of my account",
+        "password expired",
+        "change my password",
+        "account is locked",
+        "cant log in",
+        "i cant sign in"
+      ],
+      "responses": [
+        "Try these steps:\n1. Go to the login page and click Forgot password\n2. Enter your work email and check your inbox for the reset link\n3. Pick a new password with at least 12 characters, mixing letters, numbers and symbols\n4. If the account is fully locked, wait 15 minutes and try again\n\nStill locked out after that? Contact your IT admin to unlock the account manually."
+      ]
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "wifi not working",
+        "no internet connection",
+        "cannot connect to wifi",
+        "internet is down",
+        "network keeps dropping",
+        "wifi keeps disconnecting",
+        "slow internet",
+        "wifi wont connect",
+        "no wifi"
+      ],
+      "responses": [
+        "Try these steps:\n1. Turn wifi off and back on from the taskbar\n2. Restart your router, unplug it for 30 seconds then plug it back in\n3. Forget the network in wifi settings and reconnect with the password\n4. Test with another device to check if it is the network or just your computer\n\nIf only your device fails, restart it. If everything fails, the issue is with the router or your internet provider."
+      ]
+    },
+    {
+      "tag": "slow_computer",
+      "patterns": [
+        "my computer is slow",
+        "laptop running slow",
+        "pc takes forever to load",
+        "everything is lagging",
+        "computer keeps freezing",
+        "laptop is very slow"
+      ],
+      "responses": [
+        "Try these steps:\n1. Restart the computer, it clears out memory and stuck processes\n2. Open Task Manager with Ctrl+Shift+Esc and close anything using high CPU or memory that you do not need\n3. Disable heavy startup programs in the Startup tab of Task Manager\n4. Check free disk space, Windows slows down badly under 10% free\n5. Run a quick scan with Windows Security in case something is running in the background\n\nIf it is still slow after all that, the machine may need more RAM or an SSD upgrade."
+      ]
+    },
+    {
+      "tag": "printer",
+      "patterns": [
+        "printer not working",
+        "cannot print",
+        "printer is offline",
+        "print job stuck in queue",
+        "printer not found",
+        "printer says error",
+        "printer wont print"
+      ],
+      "responses": [
+        "Try these steps:\n1. Check the printer is on and connected to the same network or cable as your computer\n2. Open the print queue, cancel all stuck jobs, then try again\n3. Turn the printer off and on\n4. In Settings go to Printers and scanners, remove the printer and add it again\n\nIf it prints a test page but not your document, the problem is the app or file, not the printer."
+      ]
+    },
+    {
+      "tag": "email",
+      "patterns": [
+        "email not working",
+        "cannot send emails",
+        "outlook not syncing",
+        "not receiving emails",
+        "set up my email",
+        "outlook keeps asking for password"
+      ],
+      "responses": [
+        "Try these steps:\n1. Check your internet connection first\n2. Close and reopen Outlook, or sign out and back in on webmail\n3. Check the Outbox, a stuck email there blocks everything behind it\n4. Check your mailbox storage, a full mailbox stops new mail coming in\n5. If Outlook keeps asking for the password, update the saved password in Windows Credential Manager\n\nIf webmail works but the app does not, remove and re-add the account in the app."
+      ]
+    },
+    {
+      "tag": "vpn",
+      "patterns": [
+        "vpn not connecting",
+        "cannot access vpn",
+        "vpn keeps disconnecting",
+        "how do i connect to the vpn",
+        "vpn is very slow",
+        "vpn wont connect",
+        "vpn does not work"
+      ],
+      "responses": [
+        "Try these steps:\n1. Check your normal internet works first, VPN cannot fix a dead connection\n2. Close the VPN app fully and reopen it\n3. Try a different VPN server or location if the app allows it\n4. Restart your computer, VPN network adapters sometimes get stuck\n5. Check your VPN password has not expired\n\nIf it connects but keeps dropping, switch from wifi to a cable if you can, unstable wifi is the most common cause."
+      ]
+    },
+    {
+      "tag": "software_install",
+      "patterns": [
+        "install software",
+        "i need a new program",
+        "how do i install an application",
+        "request new software",
+        "install microsoft office",
+        "cannot install anything"
+      ],
+      "responses": [
+        "Try these steps:\n1. Check if the software is already available in your company portal or software centre\n2. If it is there, install it from the portal, that version is already approved\n3. If it is not there, raise a request with IT including the software name and the business reason\n4. If an install fails with a permissions error, you likely need admin rights, which IT can grant temporarily\n\nAvoid downloading installers from random websites, always use the official site or the company portal."
+      ]
+    },
+    {
+      "tag": "crash",
+      "patterns": [
+        "blue screen",
+        "computer crashed",
+        "bsod error",
+        "pc keeps restarting",
+        "computer wont turn on",
+        "black screen on startup",
+        "laptop wont start",
+        "pc wont boot"
+      ],
+      "responses": [
+        "Try these steps:\n1. Note down any error code on the screen, it makes diagnosis much faster\n2. Hold the power button for 10 seconds to force a shutdown, then start it again\n3. Unplug any new hardware like USB drives or docks and try booting\n4. If it boots, check Windows Update and update your drivers\n5. If it crashes repeatedly, back up your files as soon as you get in\n\nRepeated blue screens usually mean a driver or hardware fault, report the error code to IT."
+      ]
+    },
+    {
+      "tag": "audio",
+      "patterns": [
+        "no sound",
+        "audio not working",
+        "microphone not working",
+        "speakers not working",
+        "people cannot hear me",
+        "sound is crackling"
+      ],
+      "responses": [
+        "Try these steps:\n1. Check the volume is up and not muted, including the physical mute key on some laptops\n2. Click the speaker icon and make sure the right output and input device is selected\n3. Unplug and replug your headset, or reconnect it in Bluetooth settings\n4. Check app permissions, the browser or app needs microphone access in Windows privacy settings\n5. Restart the app you are using, it grabs the audio device again on launch\n\nIf sound works in one app but not another, the problem is that app's own audio settings."
+      ]
+    },
+    {
+      "tag": "display",
+      "patterns": [
+        "screen flickering",
+        "monitor not working",
+        "second screen not detected",
+        "display looks wrong",
+        "screen resolution is off",
+        "external monitor not showing"
+      ],
+      "responses": [
+        "Try these steps:\n1. Check the cable is firmly plugged in at both ends, reseat it\n2. Press Windows+P and pick Extend or Duplicate\n3. In Display settings click Detect to find the monitor\n4. Try a different cable or port, HDMI and DisplayPort cables fail more often than monitors do\n5. Update your graphics driver if flickering continues\n\nIf the monitor works on another computer, the issue is your machine's port or driver."
+      ]
+    },
+    {
+      "tag": "updates",
+      "patterns": [
+        "windows update stuck",
+        "update keeps failing",
+        "should i install the update",
+        "update taking forever",
+        "computer stuck on updating screen"
+      ],
+      "responses": [
+        "Try these steps:\n1. Give it time first, some updates genuinely take over an hour, do not power off mid-update\n2. If it is stuck on the same percentage for 2 hours or more, restart the machine\n3. Go to Settings, Windows Update, and run it again, failed updates usually succeed on retry\n4. Free up disk space if the update fails repeatedly, updates need several GB free\n\nYes, you should install updates, they patch security holes. Just save your work first."
+      ]
+    },
+    {
+      "tag": "storage",
+      "patterns": [
+        "disk is full",
+        "out of storage",
+        "low disk space warning",
+        "free up space on my laptop",
+        "c drive is full"
+      ],
+      "responses": [
+        "Try these steps:\n1. Empty the Recycle Bin, it is the fastest win\n2. In Settings search for Storage and turn on Storage Sense to clear temp files automatically\n3. Uninstall programs you no longer use from Apps and features\n4. Move large files like videos to OneDrive, a network drive or an external disk\n5. Clear the Downloads folder, it quietly collects gigabytes over time\n\nKeep at least 10 to 15% of the drive free or the whole machine slows down."
+      ]
+    },
+    {
+      "tag": "phishing",
+      "patterns": [
+        "suspicious email",
+        "i think i got phished",
+        "scam email",
+        "i clicked a bad link",
+        "is this email safe",
+        "someone is asking for my password by email"
+      ],
+      "responses": [
+        "Take this seriously and act fast:\n1. Do not click anything else in the email and do not reply\n2. If you already clicked a link or entered your password, change that password right now from a device you trust\n3. Report the email using the report phishing button, or forward it to your IT or security team\n4. Delete the email after reporting it\n5. Watch your account for strange sign-in alerts over the next few days\n\nNo legitimate company or IT team will ever ask for your password by email."
+      ]
+    },
+    {
+      "tag": "meetings",
+      "patterns": [
+        "teams not working",
+        "zoom not working",
+        "camera not working in meetings",
+        "cannot join the meeting",
+        "teams audio is broken",
+        "meeting link not opening"
+      ],
+      "responses": [
+        "Try these steps:\n1. Fully quit the app and reopen it, do not just close the window\n2. Check the camera and microphone are allowed for the app in Windows privacy settings\n3. Pick the correct camera, mic and speaker in the app's device settings before joining\n4. If the desktop app fails, join through the browser link instead, it almost always works\n5. Restart the computer if devices still do not show up\n\nJoining from the browser is the quickest workaround when a meeting is starting and the app will not behave."
+      ]
+    },
+    {
+      "tag": "backup",
+      "patterns": [
+        "how do i back up my files",
+        "backup my data",
+        "recover a deleted file",
+        "restore an old version of a file",
+        "i deleted a file by accident"
+      ],
+      "responses": [
+        "Try these steps:\n1. For a deleted file, check the Recycle Bin first, then the OneDrive or SharePoint recycle bin online, deleted cloud files sit there for about 30 days\n2. For an older version, right click the file in OneDrive or SharePoint and choose Version history\n3. To set up backups, keep your Desktop and Documents synced to OneDrive so everything is backed up automatically\n4. For anything critical, keep a second copy on an external drive as well\n\nThe golden rule is that a file that exists in only one place is not backed up."
+      ]
+    },
+    {
+      "tag": "new_hardware",
+      "patterns": [
+        "i need a new laptop",
+        "request a second monitor",
+        "my keyboard is broken",
+        "need a new mouse",
+        "request new equipment",
+        "my laptop battery is dying fast"
+      ],
+      "responses": [
+        "Try these steps:\n1. Raise a hardware request through your IT portal or manager, include what you need and why\n2. For broken equipment, mention the asset tag number, usually on a sticker underneath the device\n3. For battery issues, note how long a full charge lasts, under 2 hours usually qualifies for replacement\n4. Back up your files before handing in any device for repair or replacement\n\nMost companies approve standard peripherals like monitors, keyboards and mice quickly, laptops take longer."
+      ]
+    },
+    {
+      "tag": "custom_20",
+      "patterns": [
+        "how to reset the password"
+      ],
+      "responses": [
+        "go to the web and look for it"
+      ]
+    }
+  ]
+}
